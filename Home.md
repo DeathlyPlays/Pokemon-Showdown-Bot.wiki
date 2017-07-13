@@ -1,1 +1,3 @@
-Welcome to the Pokemon-Showdown-Bot wiki!
+# PS! Bot Wiki
+## Introduction
+Welcome to the DeathlyPlays/Pokemon-Showdown-Bot repository. The original bot was owned by Ecuacion and was updated with other Pokemon Showdown contributors. Since then [Insist](https://github.com/DeathlyPlays) and [The Run](https://github.com/TheRun98) has made many improvements regarding patching up bugs and making the system run smoothly without any errors. If you have any questions or concerns please either contact [The Run](https://github.com/TheRun98) or [Insist](https://github.com/DeathlyPlays) on GitHub or the [SpacialGaze server](spacialgaze.psim.us) on Pokemon Showdown!
